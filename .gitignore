@@ -1,0 +1,14 @@
+# 服务端
+server/config.php
+server/data/
+
+# Android
+*.iml
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+
+# 系统
+.DS_Store
