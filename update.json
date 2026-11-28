@@ -1,0 +1,9 @@
+{
+  "versionCode": 45,
+  "versionName": "1.12.1",
+  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.12.1/Seer-1.12.1-release.apk",
+  "sha256": "d30887b769554819ce69f873b0ffdec70a85a66be3471403603abade9e3e23f4",
+  "size": 15745983,
+  "force": false,
+  "notes": "1. 新增应用内自动更新，检查到新版本后直接下载安装，不再跳浏览器\n2. 下载走多条加速线路，任一条失败自动切换\n3. 下载完成自动校验 SHA-256，防止文件被篡改\n4. 更新源改为 GitHub，不再依赖单一服务器"
+}
