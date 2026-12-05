@@ -1,9 +1,9 @@
 {
-  "versionCode": 81,
-  "versionName": "1.26.5",
-  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.26.5/Seer-1.26.5-release.apk",
-  "sha256": "0f51a3c8005e4b5ee382208d11eb82a0954169ad164a7e778b12a47002118266",
-  "size": 16116617,
+  "versionCode": 82,
+  "versionName": "1.26.6",
+  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.26.6/Seer-1.26.6-release.apk",
+  "sha256": "e4b7b4b2ff685f8c15a75b2766f95b1a09794403142ad436d9bc1c7db87af0df",
+  "size": 16759696,
   "force": false,
-  "notes": "1. 修复顶栏变成一整块白色长方形、液态玻璃完全看不见的问题：白纱不透明度从 95% 降到 22%，不再把模糊糊死\n2. 顶栏改用开源 Dimezis/BlurView 做实时高斯模糊（API 31+ 走 RenderEffect，低版本走 RenderScript），消息从下面滚过时是真实的磨砂玻璃\n3. 标题去掉白色胶囊底，直接压在玻璃上；顶栏高度按状态栏自适应，不再遮挡或挤压内容\n4. 删掉消息区顶部那块 92dp 的半透明白色渐隐，它也是白板的元凶之一\n5. 取消开发版，只保留正式版；管理员账号本身不限次数，开发版没有意义"
+  "notes": "1. 液态玻璃整体重做：改用 GitHub 开源项目 QWEA0/Liquid-Glass-Android（MIT，5k+ star 同类方案，专为 Android View/XML 体系实现）\n2. 不再是'截屏高斯模糊 + 白图遮盖'，而是真实 SDF 折射、边缘色散、传感器高光和背景实时模糊；API 33+ 走 AGSL 着色器，低版本走 C++/NEON 回退\n3. 悬浮顶栏、侧边抽屉、全应用弹窗全部换成该库的 LiquidGlassView；删掉原先的 BlurView 与两层白色遮罩，白板问题从根上去掉\n4. 弹窗按官方要求做了跨窗口背景采样（backdropSource 指向 Activity content），并关闭窗口动画，避免折射冻结\n5. 附带修复：RDP 侧 fail2ban 误封与备用端口不计入本次更新"
 }
