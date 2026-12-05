@@ -1,9 +1,9 @@
 {
-  "versionCode": 86,
-  "versionName": "1.27.0",
-  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.27.0/Seer-1.27.0-release.apk",
-  "sha256": "3e6dc9619c56a870f5bd2846c7b88049815e8a6d83cbf674e8c2960c3735435f",
-  "size": 16792391,
+  "versionCode": 87,
+  "versionName": "1.28.0",
+  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.28.0/Seer-1.28.0-release.apk",
+  "sha256": "852f61235c5360166792166a80588328a454acc5e985a29fbf77dde6513c1314",
+  "size": 16117267,
   "force": false,
-  "notes": "修玻璃：顶栏不再糊成一坨、可以正常滑动，抽屉和弹窗的玻璃终于看得见了\n\n1 顶栏吃掉触摸：库 onTouchEvent 末尾无条件 return true，整条 80dp 全宽都被截获去做按压变形，消息列表在顶部滑不动。现在 setEnabled(false)+关闭按压动效，事件直接穿透到列表。\n2 顶栏一大坨：0.08 的模糊是给小卡片的值，铺满 80dp 全宽再加四边折射就是一块厚玻璃板。现在四边压平（setFlatEdges）、不做边缘折射，模糊降到 0.035。\n3 抽屉和弹窗一处玻璃都没有：兜底底色 #E6F4F2FF 是 90% 不透明白，玻璃垫在白底上，模糊采到的全是白。抽屉降到 18%，弹窗降到 22%。\n4 抽屉补回底色：1.26.8 换成 FrameLayout 时把背景删了，展开时后面直接透出消息列表。\n\n顶栏 blur 0.035 / sat 112 / tint 5%；抽屉 0.05 / 120 / 12% + 右侧 24dp 圆角；弹窗 0.05 / 125 / 20% + 22dp 圆角。"
+  "notes": "把液态玻璃整层拆了，界面回到干净的浅色卡片。\n\n1 顶栏不再是一坨灰板：删掉第三方液态玻璃控件，改成近白底板 + 底部一条 1dp 分隔线。\n2 顶部可以正常滑：那个库会无条件吃掉顶部 80dp 的手势，表现为能拖动那块玻璃；移除后列表从顶部下滑正常。\n3 侧边栏/弹窗/AI 气泡改回实底：之前压到 18%~22% 白，叠在浅紫渐变上就是一层灰；现在是 97% 以上近白 + 1dp 淡紫细边。\n4 不再有启动闪退风险：玻璃库的 Kotlin 运行时不在了，1.26.6 秒崩和 1.26.8 ClassCastException 的根因一起消失。\n5 安装包小了约 0.67MB（16.79MB → 16.12MB）。\n6 顶栏高度改为状态栏+56dp，状态提示条与任务计划卡随之下移，不再被盖住。"
 }
