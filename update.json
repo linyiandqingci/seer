@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
-  "versionName": "1.26.8",
-  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.26.8/Seer-1.26.8-release.apk",
-  "sha256": "a01cd09c9cf4a4044022cabd94d6b481ecf0a33726b9dd5fe602d321ea8ac66c",
-  "size": 16792395,
+  "versionCode": 85,
+  "versionName": "1.26.9",
+  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.26.9/Seer-1.26.9-release.apk",
+  "sha256": "e0cc7366d08c61a8bd495b4c76974caa99ad15e36f440d544ea3314f1bf22275",
+  "size": 16792383,
   "force": false,
-  "notes": "修复首页秒崩（双重保险）\n\n【根因】液态玻璃库 QWEA0/Liquid-Glass-Android 用 Kotlin 2.0 编译，枚举类初始化调用 kotlin.enums.EnumEntriesKt（Kotlin 1.9+ 才有）。工程原先的 Kotlin 运行时是 RecyclerView 间接带进来的 1.8.x，缺这个类。布局里顶栏写的是 LiquidGlassView，inflate 到那一刻就 NoClassDefFoundError，所以一点开就闪退。\n\n【修复一 依赖】\n显式声明 kotlin-stdlib 2.0.21，依赖树中 1.7/1.8 全部提升到 2.0.21；确认包内已含 EnumEntries、Intrinsics 等 106 个 Kotlin 类。\n\n【修复二 结构】\n顶栏和侧边栏在布局里改成普通 FrameLayout 空槽位，LiquidGlassView 改到代码里动态 new 并挂载，整段 try-catch。这样即使这个第三方库在任何机型上初始化失败，也只是没有玻璃效果，首页照常打开，绝不会再因为一个装饰性组件导致整个 App 进不去。\n\n【其他】\n弹窗外壳的构造同样放进 try，失败回退半透明卡片。\n\n玻璃参数与 1.26.7 一致：顶栏 blur 0.08 / saturation 135 / tint 5% 白，抽屉 blur 0.09 / 130 / 15% 白。"
+  "notes": "修复 1.26.8 引入的启动崩溃\n\n【本次报错】\njava.lang.ClassCastException: android.widget.FrameLayout cannot be cast to android.widget.LinearLayout\nat com.qingci.ai.MainActivity.onCreate\n\n1.26.8 为了不让液态玻璃库在 inflate 阶段拖垮首页，把抽屉容器从 LinearLayout 换成了 FrameLayout 空槽位，但代码里还留着 drawer = (LinearLayout) findViewById(R.id.drawer)，一进 onCreate 就类型转换失败。这是我的疏漏。\n\n【修复】\ndrawer 字段改为 View（它的所有用法 setVisibility / bringToFront / setTranslationX / setLayerType / animate / getWidth 都是 View 级方法，不需要 LinearLayout）。\n\n【已做的全量核对】\n把所有 (类型) findViewById(R.id.x) 和隐式泛型推断赋值，跟布局里每个 id 的实际标签逐项比对，覆盖全部 layout，确认没有第二处类型不匹配。\n\n【现状】\n首页不会再因为容器类型崩，也不会因为液态玻璃库构造失败崩（玻璃在代码里 new，整段 try-catch，失败只是没有效果）。"
 }
