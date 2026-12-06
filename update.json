@@ -1,9 +1,9 @@
 {
-  "versionCode": 87,
-  "versionName": "1.28.0",
-  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.28.0/Seer-1.28.0-release.apk",
-  "sha256": "852f61235c5360166792166a80588328a454acc5e985a29fbf77dde6513c1314",
-  "size": 16117267,
+  "versionCode": 88,
+  "versionName": "1.29.0",
+  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.29.0/Seer-1.29.0-release.apk",
+  "sha256": "5d11021be16d94311ac7618df547e4bfa1eaffe60e16c6a77d645fa5112c275c",
+  "size": 13626379,
   "force": false,
-  "notes": "把液态玻璃整层拆了，界面回到干净的浅色卡片。\n\n1 顶栏不再是一坨灰板：删掉第三方液态玻璃控件，改成近白底板 + 底部一条 1dp 分隔线。\n2 顶部可以正常滑：那个库会无条件吃掉顶部 80dp 的手势，表现为能拖动那块玻璃；移除后列表从顶部下滑正常。\n3 侧边栏/弹窗/AI 气泡改回实底：之前压到 18%~22% 白，叠在浅紫渐变上就是一层灰；现在是 97% 以上近白 + 1dp 淡紫细边。\n4 不再有启动闪退风险：玻璃库的 Kotlin 运行时不在了，1.26.6 秒崩和 1.26.8 ClassCastException 的根因一起消失。\n5 安装包小了约 0.67MB（16.79MB → 16.12MB）。\n6 顶栏高度改为状态栏+56dp，状态提示条与任务计划卡随之下移，不再被盖住。"
+  "notes": "内置本地 Ubuntu 24.04，AI 可以自己 apt 装工具。\n\n1 新增 linux_exec / linux_read / linux_write / linux_status 四个工具，AI 直接在手机里的 Linux 执行命令，缺什么装什么。\n2 rootfs 不占安装包：首次用到时下载 62MB，断点续传，之后一直复用。\n3 用的是 proot 用户空间，不需要 root，碰不到 Android 系统分区。\n4 仅 arm64 设备可用；非 arm64 不会向模型暴露这些工具。\n5 安装包 13.6MB，比上一版还小一点。"
 }
