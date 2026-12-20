@@ -1,9 +1,9 @@
 {
-    "versionCode": 12210650,
-    "versionName": "2.1.3",
-    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.3-release.apk",
-    "sha256": "f0c2977c25993325524cc36f317566d77127fc1c0282924771e40ed25b75feb5",
-    "size": 487121551,
+    "versionCode": 12210713,
+    "versionName": "2.1.4",
+    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.4-release.apk",
+    "sha256": "0f107381b77871155d7fadfe001652d4ebaaba4167ff56dbee0b84bee1abdee3",
+    "size": 487121495,
     "force": false,
-    "notes": "修复 XFCE 桌面打开崩溃/超时：首次启动自动生成 MIME 数据库，解决图标加载失败导致的面板与桌面崩溃循环；输入框上方新增「构建模式」，一键填入源码构建与二改协作提示词。"
+    "notes": "「构建模式」点击后自动附带工具链下载清单（toolchain-downloads.csv），AI 可按需下载 NDK / SDK / JDK / CMake / Ninja 等工具；包含 2.1.3 的 XFCE 桌面崩溃修复与构建模式提示词。"
 }
