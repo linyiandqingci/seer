@@ -1,9 +1,9 @@
 {
-  "versionCode": 88,
-  "versionName": "1.29.0",
-  "apkUrl": "https://github.com/linyiandqingci/seer/releases/download/v1.29.0/Seer-1.29.0-release.apk",
-  "sha256": "5d11021be16d94311ac7618df547e4bfa1eaffe60e16c6a77d645fa5112c275c",
-  "size": 13626379,
-  "force": false,
-  "notes": "内置本地 Ubuntu 24.04，AI 可以自己 apt 装工具。\n\n1 新增 linux_exec / linux_read / linux_write / linux_status 四个工具，AI 直接在手机里的 Linux 执行命令，缺什么装什么。\n2 rootfs 不占安装包：首次用到时下载 62MB，断点续传，之后一直复用。\n3 用的是 proot 用户空间，不需要 root，碰不到 Android 系统分区。\n4 仅 arm64 设备可用；非 arm64 不会向模型暴露这些工具。\n5 安装包 13.6MB，比上一版还小一点。"
+    "versionCode": 12201257,
+    "versionName": "2.1.1",
+    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.1-release.apk",
+    "sha256": "08af9b4820ea0421091b8b1ab03a8ad7a4e57ad3daa64756f58a8c9bb9392ed1",
+    "size": 487100855,
+    "force": false,
+    "notes": "内置 Ubuntu 桌面（XFCE）与「ubuntu协助」入口；人机互通：AI 可弹出「我遇到了麻烦」申请窗，确认后拉起桌面并在顶部走马灯显示诉求，点「我已完成 / 我无法完成」自动关桌面并回传结果；小鱼干余额与扣费改为以思亦云端为准；内置 WorkBuddy Optimize 插件（dsh-go-workbuddy-optimize@1.9.26）自动安装；设置→模型 新增「开启神秘力量」，一键安装 Purge 社区插件并弹出使用教程；开屏动画与加载条看板娘循环动画更新。"
 }
