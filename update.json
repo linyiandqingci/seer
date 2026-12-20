@@ -1,9 +1,9 @@
 {
-    "versionCode": 12201257,
-    "versionName": "2.1.1",
-    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.1-release.apk",
-    "sha256": "08af9b4820ea0421091b8b1ab03a8ad7a4e57ad3daa64756f58a8c9bb9392ed1",
-    "size": 487100855,
+    "versionCode": 12210613,
+    "versionName": "2.1.2",
+    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.2-release.apk",
+    "sha256": "4cce65201f6f0b0980b51ed6ad4bcbffd3a9dd1dfe2caef69b1ca4b3351aa78a",
+    "size": 487116399,
     "force": false,
-    "notes": "内置 Ubuntu 桌面（XFCE）与「ubuntu协助」入口；人机互通：AI 可弹出「我遇到了麻烦」申请窗，确认后拉起桌面并在顶部走马灯显示诉求，点「我已完成 / 我无法完成」自动关桌面并回传结果；小鱼干余额与扣费改为以思亦云端为准；内置 WorkBuddy Optimize 插件（dsh-go-workbuddy-optimize@1.9.26）自动安装；设置→模型 新增「开启神秘力量」，一键安装 Purge 社区插件并弹出使用教程；开屏动画与加载条看板娘循环动画更新。"
+    "notes": "新增「Root 模式」：设置 › 系统权限 打开后 AI 可用 seer-root 直接在 Android 真机上以 root 执行命令；修复 XFCE 桌面打开超时：等待延长到 180 秒、自动用 dbus-run-session 重试、核心组件就绪即进入桌面，超时自动清理残留会话与显示层。"
 }
