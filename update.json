@@ -1,9 +1,9 @@
 {
-    "versionCode": 12210613,
-    "versionName": "2.1.2",
-    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.2-release.apk",
-    "sha256": "4cce65201f6f0b0980b51ed6ad4bcbffd3a9dd1dfe2caef69b1ca4b3351aa78a",
-    "size": 487116399,
+    "versionCode": 12210650,
+    "versionName": "2.1.3",
+    "apkUrl": "https://siyiseer.de5.net/download/Seer-2.1.3-release.apk",
+    "sha256": "f0c2977c25993325524cc36f317566d77127fc1c0282924771e40ed25b75feb5",
+    "size": 487121551,
     "force": false,
-    "notes": "新增「Root 模式」：设置 › 系统权限 打开后 AI 可用 seer-root 直接在 Android 真机上以 root 执行命令；修复 XFCE 桌面打开超时：等待延长到 180 秒、自动用 dbus-run-session 重试、核心组件就绪即进入桌面，超时自动清理残留会话与显示层。"
+    "notes": "修复 XFCE 桌面打开崩溃/超时：首次启动自动生成 MIME 数据库，解决图标加载失败导致的面板与桌面崩溃循环；输入框上方新增「构建模式」，一键填入源码构建与二改协作提示词。"
 }
