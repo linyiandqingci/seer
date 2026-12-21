@@ -1,9 +1,9 @@
 {
-    "versionCode": 12210713,
-    "versionName": "2.1.4",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.4/Seer-2.1.4-release.apk",
-    "sha256": "0f107381b77871155d7fadfe001652d4ebaaba4167ff56dbee0b84bee1abdee3",
-    "size": 487121495,
+    "versionCode": 12220708,
+    "versionName": "2.1.5",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.5/Seer-2.1.5-release.apk",
+    "sha256": "cf0aafdd641e2ffdd93164b8052ac52f1bd13861283f6941116a403957679aac",
+    "size": 487125887,
     "force": false,
-    "notes": "「构建模式」点击后自动附带工具链下载清单（toolchain-downloads.csv），AI 可按需下载 NDK / SDK / JDK / CMake / Ninja 等工具；包含 2.1.3 的 XFCE 桌面崩溃修复与构建模式提示词。"
+    "notes": "新增「云端公告」：启动后拉取思亦云端公告并弹窗提示，同一条只弹一次；修复内置版本号停在 2.1.1 的问题，构建自动同步内置版本。"
 }
