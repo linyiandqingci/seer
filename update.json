@@ -1,9 +1,9 @@
 {
-    "versionCode": 12220708,
-    "versionName": "2.1.5",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.5/Seer-2.1.5-release.apk",
-    "sha256": "cf0aafdd641e2ffdd93164b8052ac52f1bd13861283f6941116a403957679aac",
-    "size": 487125887,
+    "versionCode": 12222217,
+    "versionName": "2.1.6",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.6/Seer-2.1.6-release.apk",
+    "sha256": "d5e505217111a40c976bd2c5f96771cbc386923f355e017683d248f862c7e7a7",
+    "size": 487137875,
     "force": false,
-    "notes": "新增「云端公告」：启动后拉取思亦云端公告并弹窗提示，同一条只弹一次；修复内置版本号停在 2.1.1 的问题，构建自动同步内置版本。"
+    "notes": "云端管理台重做并整合许愿池/公告/TTS 秘钥池；App 侧边栏新增公共许愿池（bug/新功能/优化/其他 + 正文，AI 垃圾过滤与 +1）；公告弹窗新增「永久关闭」与「关闭」；语音新增自动朗读开关与 TTS 随机秘钥失败自动重试。"
 }
