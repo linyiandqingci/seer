@@ -1,9 +1,9 @@
 {
-    "versionCode": 12232251,
-    "versionName": "2.1.7",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.7/Seer-2.1.7-release.apk",
-    "sha256": "a48ef3da1c2d340f2cb1e95da21d5f571159ebd7c0c94bb6c5ce10679164213e",
-    "size": 486780979,
+    "versionCode": 12240036,
+    "versionName": "2.1.8",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.8/Seer-2.1.8-release.apk",
+    "sha256": "3693b84cdd78ae12cc6d4503a8fcc39203407876e96971b48cee9c2f7aa9f384",
+    "size": 487142819,
     "force": false,
-    "notes": "思亦星芒新视觉：启动画面、加载动画、四套桌面图标与主题单色图标全部换新；许愿池必须登录思亦 SEER 账号，每个账号每天限提 1 条愿望。"
+    "notes": "恢复原版启动画面、加载动画、桌面图标与口号；许愿池必须登录思亦 SEER 账号，每个账号每天限提 1 条愿望。"
 }
