@@ -1,9 +1,9 @@
 {
-    "versionCode": 12222217,
-    "versionName": "2.1.6",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.6/Seer-2.1.6-release.apk",
-    "sha256": "d5e505217111a40c976bd2c5f96771cbc386923f355e017683d248f862c7e7a7",
-    "size": 487137875,
+    "versionCode": 12232251,
+    "versionName": "2.1.7",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.7/Seer-2.1.7-release.apk",
+    "sha256": "a48ef3da1c2d340f2cb1e95da21d5f571159ebd7c0c94bb6c5ce10679164213e",
+    "size": 486780979,
     "force": false,
-    "notes": "云端管理台重做并整合许愿池/公告/TTS 秘钥池；App 侧边栏新增公共许愿池（bug/新功能/优化/其他 + 正文，AI 垃圾过滤与 +1）；公告弹窗新增「永久关闭」与「关闭」；语音新增自动朗读开关与 TTS 随机秘钥失败自动重试。"
+    "notes": "思亦星芒新视觉：启动画面、加载动画、四套桌面图标与主题单色图标全部换新；许愿池必须登录思亦 SEER 账号，每个账号每天限提 1 条愿望。"
 }
