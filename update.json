@@ -1,9 +1,9 @@
 {
-    "versionCode": 12242336,
-    "versionName": "2.1.9",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.9/Seer-2.1.9-release.apk",
-    "sha256": "ce76ea7c1c008755083dbd1048d2ce3712afa776116aa891d2e9de561a08c5c2",
-    "size": 487118523,
+    "versionCode": 12250212,
+    "versionName": "2.1.10",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.10/Seer-2.1.10-release.apk",
+    "sha256": "401aef454c8e4c0742bd155571def0da03b8d62cfd1a11be6096ad33973ae70b",
+    "size": 487118303,
     "force": false,
-    "notes": "修复部分设备启动闪退（开屏广告渠道适配异常）；其余功能与 2.1.8 相同。"
+    "notes": "修复「ubuntu协助」桌面启动一直停在主页、180 秒后提示超时的问题（桌面应启动了却收不到就绪信号）；其余功能与 2.1.9 相同。"
 }
