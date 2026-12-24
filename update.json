@@ -1,9 +1,9 @@
 {
-    "versionCode": 12240036,
-    "versionName": "2.1.8",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.8/Seer-2.1.8-release.apk",
-    "sha256": "3693b84cdd78ae12cc6d4503a8fcc39203407876e96971b48cee9c2f7aa9f384",
-    "size": 487142819,
+    "versionCode": 12242336,
+    "versionName": "2.1.9",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.9/Seer-2.1.9-release.apk",
+    "sha256": "ce76ea7c1c008755083dbd1048d2ce3712afa776116aa891d2e9de561a08c5c2",
+    "size": 487118523,
     "force": false,
-    "notes": "恢复原版启动画面、加载动画、桌面图标与口号；许愿池必须登录思亦 SEER 账号，每个账号每天限提 1 条愿望。"
+    "notes": "修复部分设备启动闪退（开屏广告渠道适配异常）；其余功能与 2.1.8 相同。"
 }
