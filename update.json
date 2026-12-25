@@ -1,9 +1,9 @@
 {
-    "versionCode": 12250212,
-    "versionName": "2.1.10",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.10/Seer-2.1.10-release.apk",
-    "sha256": "401aef454c8e4c0742bd155571def0da03b8d62cfd1a11be6096ad33973ae70b",
-    "size": 487118303,
+    "versionCode": 12252208,
+    "versionName": "2.1.11",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.11/Seer-2.1.11-release.apk",
+    "sha256": "b9b1df714c29a758b9526026a402c7283a66c39873ede6ad87137b8cbe7fe8be",
+    "size": 487118355,
     "force": false,
-    "notes": "修复「ubuntu协助」桌面启动一直停在主页、180 秒后提示超时的问题（桌面应启动了却收不到就绪信号）；其余功能与 2.1.9 相同。"
+    "notes": "新增输入模式切换（触控板/触摸屏，可在桌面左下角一键切换）；修复鼠标/触控板指针掉帧、不跟手、点击拖拽延迟、双指滚轮卡顿的问题；其余功能与 2.1.10 相同。"
 }
