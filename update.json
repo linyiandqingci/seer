@@ -1,9 +1,9 @@
 {
-    "versionCode": 12252208,
-    "versionName": "2.1.11",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.11/Seer-2.1.11-release.apk",
-    "sha256": "b9b1df714c29a758b9526026a402c7283a66c39873ede6ad87137b8cbe7fe8be",
-    "size": 487118355,
+    "versionCode": 12260104,
+    "versionName": "2.1.12",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.12/Seer-2.1.12-release.apk",
+    "sha256": "163c359f6b6ac05237780acdaa22207e902828251866308f0b1f4a1953b39b10",
+    "size": 485625926,
     "force": false,
-    "notes": "新增输入模式切换（触控板/触摸屏，可在桌面左下角一键切换）；修复鼠标/触控板指针掉帧、不跟手、点击拖拽延迟、双指滚轮卡顿的问题；其余功能与 2.1.10 相同。"
+    "notes": "「开启神秘力量」改为安装 Kacr破甲插件（dsh-go-purge 0.9.6），更新教程图，点击卡片直接打开插件面板；其余功能与 2.1.11 相同。"
 }
