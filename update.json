@@ -1,9 +1,9 @@
 {
-    "versionCode": 12261644,
-    "versionName": "2.1.14",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.14/Seer-2.1.14-release.apk",
-    "sha256": "eab18fe2d6ad6c2156d1d41b6e6621a694311930d3b7081d19a1d33774d91d7e",
-    "size": 485641198,
+    "versionCode": 12261838,
+    "versionName": "2.1.15",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.15/Seer-2.1.15-release.apk",
+    "sha256": "6d3ce28597d7e47fa356d44a8e63468db9dcb5d29b95cde74fb275a8973d36ac",
+    "size": 485640854,
     "force": false,
-    "notes": "首次进入软件需登录 SEER 账号，登录页已整合注册（邮箱验证码 + 图形验证码，无需去官网）；退出登录后会回到登录页；其余功能与 2.1.13 相同。"
+    "notes": "语音语气标记改用 Fish Audio 官方的方括号写法（[开心] [强调] 等），语气提示改为写进系统提示词，不再随每条消息显示在聊天气泡里；其它语音引擎朗读时会自动去掉语气标记；其余功能与 2.1.14 相同。"
 }
