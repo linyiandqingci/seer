@@ -1,9 +1,9 @@
 {
-    "versionCode": 12261838,
-    "versionName": "2.1.15",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.15/Seer-2.1.15-release.apk",
-    "sha256": "6d3ce28597d7e47fa356d44a8e63468db9dcb5d29b95cde74fb275a8973d36ac",
-    "size": 485640854,
+    "versionCode": 12262014,
+    "versionName": "2.1.16",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.16/Seer-2.1.16-release.apk",
+    "sha256": "7e9ecf9c6786d96e087b1b3cd59103931a540bdbd907e68803136c02dfde1332",
+    "size": 486013687,
     "force": false,
-    "notes": "语音语气标记改用 Fish Audio 官方的方括号写法（[开心] [强调] 等），语气提示改为写进系统提示词，不再随每条消息显示在聊天气泡里；其它语音引擎朗读时会自动去掉语气标记；其余功能与 2.1.14 相同。"
+    "notes": "全 App 开关与胶囊分段选择器升级为液态玻璃：按下滑块升起玻璃透镜、松手弹簧回弹，分段支持滑动切换；静止时零 shader 开销，不与原有玻璃卡片重复叠加，关闭模糊或减少动态效果时自动降级。"
 }
