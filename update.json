@@ -1,9 +1,9 @@
 {
-    "versionCode": 12261312,
-    "versionName": "2.1.13",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.13/Seer-2.1.13-release.apk",
-    "sha256": "e3a95df02e3e0ffd0826b96d50c554ba88068e86c4a16c6a24cee0172f1518b6",
-    "size": 485630450,
+    "versionCode": 12261644,
+    "versionName": "2.1.14",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.14/Seer-2.1.14-release.apk",
+    "sha256": "eab18fe2d6ad6c2156d1d41b6e6621a694311930d3b7081d19a1d33774d91d7e",
+    "size": 485641198,
     "force": false,
-    "notes": "新增语音唤醒（小汐小汐 / hi！seer）与应用外悬浮胶囊；朗读支持语气标注；构建模式与 Ubuntu 桌面协助可让用户接手操作；其余功能与 2.1.12 相同。"
+    "notes": "首次进入软件需登录 SEER 账号，登录页已整合注册（邮箱验证码 + 图形验证码，无需去官网）；退出登录后会回到登录页；其余功能与 2.1.13 相同。"
 }
