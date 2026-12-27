@@ -1,9 +1,9 @@
 {
-    "versionCode": 12272018,
-    "versionName": "2.1.17",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.17/Seer-2.1.17-release.apk",
-    "sha256": "15eeb6690d989c122c543ad34a9c20ccbbacdd8db571c4fc5782fa2bc701223b",
-    "size": 490548137,
+    "versionCode": 12272127,
+    "versionName": "2.1.18",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.18/Seer-2.1.18-release.apk",
+    "sha256": "c40470ec64ccaca9200d74f374ad884272581c0845946d74ba2de7ba1a3f0fcb",
+    "size": 490547917,
     "force": false,
     "notes": "深空紫三栏重设计（手机/竖屏），中间页签整合为「全部功能」；首页闲置 5 秒只沉导航、输入条补位，点右下角 ⌃ 复原，发消息后同样生效；修复输入法弹起顶回/丢焦点与底部阴影遮盖；悬浮液态玻璃胶囊导航与切页动画；设置页玻璃皮肤与思汐插画背景、插件市场插画背景；插画与二级页错峰预热、玻璃自动降档；思汐宠物 sixi 恢复并设为默认宠物、默认开启。"
 }
