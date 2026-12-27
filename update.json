@@ -1,9 +1,9 @@
 {
-    "versionCode": 12262014,
-    "versionName": "2.1.16",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.16/Seer-2.1.16-release.apk",
-    "sha256": "7e9ecf9c6786d96e087b1b3cd59103931a540bdbd907e68803136c02dfde1332",
-    "size": 486013687,
+    "versionCode": 12270814,
+    "versionName": "2.1.17",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.17/Seer-2.1.17-release.apk",
+    "sha256": "e349e9a0c5bac3b543f6228a81274c5791a2ff54b66970760b2c10e75234232d",
+    "size": 486024583,
     "force": false,
-    "notes": "全 App 开关与胶囊分段选择器升级为液态玻璃：按下滑块升起玻璃透镜、松手弹簧回弹，分段支持滑动切换；静止时零 shader 开销，不与原有玻璃卡片重复叠加，关闭模糊或减少动态效果时自动降级。"
+    "notes": "液态玻璃扩展到卡片、输入框、侧边栏与弹层；开屏品牌排版居中平衡；修复首次登录与许愿池登录态不同步；注册验证码同邮箱/设备/IP 每天限 5 次并自动清理；默认主题改为思亦白紫·深色。"
 }
