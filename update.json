@@ -1,9 +1,9 @@
 {
-    "versionCode": 12272127,
-    "versionName": "2.1.18",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.18/Seer-2.1.18-release.apk",
-    "sha256": "c40470ec64ccaca9200d74f374ad884272581c0845946d74ba2de7ba1a3f0fcb",
-    "size": 490547917,
+    "versionCode": 12282136,
+    "versionName": "2.1.19",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.19/Seer-2.1.19-release.apk",
+    "sha256": "ac8d9136f24024a468390ee558956daec7973d551c21318539b9a0e654309112",
+    "size": 490547561,
     "force": false,
-    "notes": "深空紫三栏重设计（手机/竖屏），中间页签整合为「全部功能」；首页闲置 5 秒只沉导航、输入条补位，点右下角 ⌃ 复原，发消息后同样生效；修复输入法弹起顶回/丢焦点与底部阴影遮盖；悬浮液态玻璃胶囊导航与切页动画；设置页玻璃皮肤与思汐插画背景、插件市场插画背景；插画与二级页错峰预热、玻璃自动降档；思汐宠物 sixi 恢复并设为默认宠物、默认开启。"
+    "notes": "深空紫三栏重设计（手机/竖屏），中间页签整合为「全部功能」；首页闲置 5 秒只沉导航、输入条补位，点右下角 ⌃ 复原，发消息后同样生效；修复输入法弹起顶回/丢焦点与底部阴影遮盖；悬浮液态玻璃胶囊导航与切页动画；设置页玻璃皮肤与思汐插画背景、插件市场插画背景；插画与二级页错峰预热、玻璃自动降档；开屏插画解码宽度与预热错峰进一步减负，降低内存峰值防闪退；思汐宠物 sixi 恢复并设为默认宠物、默认开启。"
 }
