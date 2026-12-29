@@ -1,9 +1,9 @@
 {
-    "versionCode": 12282329,
-    "versionName": "2.1.20",
-    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.20/Seer-2.1.20-release.apk",
-    "sha256": "24bae500995fd92224164d9bddfa70ad64c6d7c1a371db1861a16ef986e872ff",
-    "size": 490548801,
+    "versionCode": 12292204,
+    "versionName": "2.1.21",
+    "apkUrl": "https://gh-proxy.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.21/Seer-2.1.21-release.apk",
+    "sha256": "ade6d0028af15d908007bc61837031425cfe004c9fefe415e542a30e455767a3",
+    "size": 490557837,
     "force": false,
-    "notes": "深空紫三栏重设计（手机/竖屏），中间页签整合为「全部功能」；首页闲置 5 秒只沉导航、输入条补位，点右下角 ⌃ 复原，发消息后同样生效；修复输入法弹起顶回/丢焦点与底部阴影遮盖；悬浮液态玻璃胶囊导航与切页动画；设置页玻璃皮肤与思汐插画背景、插件市场插画背景；插画与二级页错峰预热、玻璃自动降档、开屏减负防闪退；卡片提高透明度、插画背景更清楚；思汐宠物默认放大；设置 › 主题新增「液态玻璃」开关；思汐宠物 sixi 恢复并设为默认宠物、默认开启。"
+    "notes": "侧边栏新增创意工坊（主页插画背景、默认 Minecraft 模组模板、名称+正文最多100字、单人单条额度、本地规则+免费AI过滤后进入管理员面板审核）；修复功能页「全部设置」误跳设置-搜索；设置分类二级页统一套用设置页背景；用户/AI消息气泡与底部输入条再提高一点点透明度。"
 }
