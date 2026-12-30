@@ -1,9 +1,9 @@
 {
-    "versionCode": 12292204,
-    "versionName": "2.1.21",
-    "apkUrl": "https://gh.monlor.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.21/Seer-2.1.21-release.apk",
-    "sha256": "ade6d0028af15d908007bc61837031425cfe004c9fefe415e542a30e455767a3",
-    "size": 490557837,
+    "versionCode": 12310704,
+    "versionName": "2.1.22",
+    "apkUrl": "https://gh.monlor.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.22/Seer-2.1.22-release.apk",
+    "sha256": "e2e5d9d49972e17dc9c4465674b752c3d6e7d49db8f5a37950fc171974421a42",
+    "size": 490577617,
     "force": false,
-    "notes": "侧边栏新增创意工坊（主页插画背景、默认 Minecraft 模组模板、名称+正文最多100字、单人单条额度、本地规则+免费AI过滤后进入管理员面板审核）；修复功能页「全部设置」误跳设置-搜索；设置分类二级页统一套用设置页背景；用户/AI消息气泡与底部输入条再提高一点点透明度。"
+    "notes": "语音唤醒补齐权限申请与试录界面（麦克风/悬浮窗/通知状态、一键授权、现场试说「小汐小汐」或「hi！seer」）；账号允许最多 2 台设备同时登录，第 3 台登录提示设备已满并可选择删除任意设备，账号页新增登录设备管理；清单与官网下载地址统一走 gh.monlor.com 加速头。"
 }
