@@ -1,9 +1,9 @@
 {
-    "versionCode": 12310704,
-    "versionName": "2.1.22",
-    "apkUrl": "https://gh.monlor.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.22/Seer-2.1.22-release.apk",
-    "sha256": "e2e5d9d49972e17dc9c4465674b752c3d6e7d49db8f5a37950fc171974421a42",
-    "size": 490577617,
+    "versionCode": 12312309,
+    "versionName": "2.1.23",
+    "apkUrl": "https://siyiseer.de5.net/seer/Seer-2.1.23-release.apk",
+    "sha256": "7b1c4fad49c57d7b86ce90c13b4245d64d7f7cf74af1a90423c436af95da9be6",
+    "size": 490612269,
     "force": false,
-    "notes": "语音唤醒补齐权限申请与试录界面（麦克风/悬浮窗/通知状态、一键授权、现场试说「小汐小汐」或「hi！seer」）；账号允许最多 2 台设备同时登录，第 3 台登录提示设备已满并可选择删除任意设备，账号页新增登录设备管理；清单与官网下载地址统一走 gh.monlor.com 加速头。"
+    "notes": "神秘力量内置 Kacr破甲插件升级 0.9.8（一键开启密码锁 + 提示词文件注入）；账号分级：主账号「林亦哦」可设置管理员并删除账号，管理员无限小鱼干与免广告；更新源改为服务器优先，APK 直接由服务器托管，不再受 GitHub 速度影响。"
 }
