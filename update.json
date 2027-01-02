@@ -1,9 +1,13 @@
 {
-    "versionCode": 12312309,
-    "versionName": "2.1.23",
-    "apkUrl": "https://gh.monlor.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.23/Seer-2.1.23-release.apk",
-    "sha256": "7b1c4fad49c57d7b86ce90c13b4245d64d7f7cf74af1a90423c436af95da9be6",
-    "size": 490612269,
-    "force": false,
-    "notes": "神秘力量内置 Kacr破甲插件升级 0.9.8（一键开启密码锁 + 提示词文件注入）；账号分级：主账号「林亦哦」可设置管理员并删除账号，管理员无限小鱼干与免广告；更新清单改由服务器优先提供，APK 下载仍走 gh.monlor.com 加速头，不再受 GitHub 速度影响。"
+    "versionName": "2.1.24",
+    "versionCode": 101021127,
+    "apkUrl": "https://gh.monlor.com/https://github.com/linyiandqingci/seer/releases/download/v2.1.24/Seer-2.1.24-release.apk",
+    "sha256": "87e9e86c7de405c633d25550fb8367f7dad3a844c51667439a14e92ff3a598a3",
+    "size": 490635801,
+    "notes": [
+        "新增「备份与迁移」：聊天、插件、酒馆与设置一键导出导入，首页导入入口也挪到了设置里。",
+        "修复插件下载偶发失败（网络抖动自动重试）。",
+        "修复背景图偶发串图、对话内容偶发空白、频繁切页输入框闪黑。"
+    ],
+    "mandatory": false
 }
